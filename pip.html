@@ -1,0 +1,104 @@
+<title>Info penerima PIP SMKN 1 Sungai Rumbai</title>
+<meta name="claude:search" content="Halaman pencarian daftar siswa penerima Program Indonesia Pintar (PIP) tahun 2026 di SMKN 1 Sungai Rumbai. Pengunjung bisa mencari nama dan memfilter status Nominasi atau Pemberian. Tidak menampilkan nomor rekening. Mirip daftar pengumuman penerima bantuan sekolah.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+:root{
+/* Layout: kepala halaman berwarna, ringkasan angka, filter, lalu daftar siswa (tabel di layar lebar, kartu di ponsel) */
+--bg:#f3f6f8;--surface:#ffffff;--fg:#14232b;--muted:#5a6b75;--line:#dbe3e8;
+--brand:#0b5d7a;--brand-fg:#ffffff;--nom:#0b5d7a;--nom-bg:#dff0f6;--pem:#8a5a00;--pem-bg:#fdf0d2;
+--font-d:"Space Grotesk",system-ui,sans-serif;--font-b:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e171c;--surface:#16232a;--fg:#e6eef2;--muted:#93a6b0;--line:#27373f;--brand:#0f6f93;--brand-fg:#ffffff;--nom:#8fd3ea;--nom-bg:#17394a;--pem:#f1c66b;--pem-bg:#3d2f10;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e171c;--surface:#16232a;--fg:#e6eef2;--muted:#93a6b0;--line:#27373f;--brand:#0f6f93;--brand-fg:#ffffff;--nom:#8fd3ea;--nom-bg:#17394a;--pem:#f1c66b;--pem-bg:#3d2f10;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-b);font-size:15px;line-height:1.5}
+.band{background:var(--brand);color:var(--brand-fg);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:28px}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:500}
+h1{font-family:var(--font-d);font-size:clamp(24px,5vw,34px);line-height:1.15;margin:6px 0 8px;text-wrap:balance}
+.band p{margin:0;max-width:60ch;opacity:.92}
+main{padding-block:20px 40px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.stat b{display:block;font-family:var(--font-d);font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.tools>*{min-width:0}
+input[type=search],select{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:9px 12px;height:42px}
+input[type=search]{flex:1 1 240px}
+select{flex:0 1 160px}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.count{font-size:13px;color:var(--muted);margin:0 0 8px}
+.tablebox{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.no{color:var(--muted);font-variant-numeric:tabular-nums;width:1%}
+td.nm{font-weight:500;white-space:normal}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 10px;border-radius:99px}
+.pill.Nominasi{background:var(--nom-bg);color:var(--nom)}
+.pill.Pemberian{background:var(--pem-bg);color:var(--pem)}
+.empty{padding:32px 16px;text-align:center;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:16px;max-width:70ch}
+.info{margin-top:28px}
+.info h2{font-family:var(--font-d);font-size:22px;margin:0 0 12px}
+.lead{margin:0 0 10px}
+.req{list-style:none;counter-reset:r;margin:0;padding:0;display:grid;gap:8px}
+.req li{counter-increment:r;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px 12px 52px;position:relative;min-width:0}
+.req li::before{content:counter(r);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--brand);color:var(--brand-fg);font-weight:600;font-size:13px;display:grid;place-items:center}
+.dl-h{font-family:var(--font-d);font-size:16px;margin:20px 0 8px}
+.dl+.dl{margin-top:8px}
+.dl{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--brand);border-radius:8px;padding:12px 14px;color:var(--fg);text-decoration:none}
+.dl:hover{background:var(--nom-bg)}
+.dl-ic{flex:none;width:36px;height:36px;border-radius:8px;background:var(--brand);color:var(--brand-fg);display:grid;place-items:center;font-size:20px}
+.dl b{display:block}.dl small{display:block;color:var(--muted);font-size:13px}
+@media (max-width:560px){
+ .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.stat{padding:10px}.stat b{font-size:22px}
+ thead{display:none}table,tbody,tr,td{display:block;width:100%}
+ tr{padding:12px 14px;border-bottom:1px solid var(--line)}
+ td{border:0;padding:1px 0;white-space:normal}
+ td.no{display:none}td.nm{font-size:16px;margin-bottom:4px}
+ td.st{margin-top:2px}
+}
+</style>
+<div class="band"><div class="wrap">
+<div class="eyebrow">SMKN 1 Sungai Rumbai · Tahun 2026</div>
+<h1>Informasi penerima PIP</h1>
+<p>Daftar peserta didik penerima Program Indonesia Pintar. Cari nama untuk melihat statusnya, lalu lengkapi syarat penerima baru di bawah.</p>
+</div></div>
+<main><div class="wrap">
+<div class="stats" id="stats"></div>
+<div class="tools">
+<input type="search" id="q" placeholder="Cari nama siswa" aria-label="Cari nama siswa" autocomplete="off">
+<select id="fs" aria-label="Status"><option value="">Semua status</option><option>Nominasi</option><option>Pemberian</option></select>
+</div>
+<p class="count" id="count"></p>
+<div class="tablebox"><table><thead><tr><th>No</th><th>Nama peserta didik</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" hidden>Tidak ada siswa yang cocok. Coba kata kunci lain.</div></div>
+<div class="info"><h2>Syarat penerima baru</h2>
+<p class="lead">Serahkan ke pihak sekolah (Tata Usaha).</p>
+<p class="lead">Mohon segera lengkapi dokumen berikut:</p>
+<ol class="req"><li>Fotokopi Kartu Keluarga (KK)</li><li>Fotokopi KTP orang tua atau wali</li><li>Formulir bank: download dan print sendiri, isi, lalu tanda tangani oleh orang tua</li><li>Surat Keterangan (SK) Penerima PIP dari sekolah</li></ol>
+<h3 class="dl-h">Unduh berkas</h3>
+<a class="dl" href="https://drive.google.com/file/d/1H4GzSunKKxpqxwusiIdOFbEz7o_8mwuw/view?usp=sharing" target="_blank" rel="noopener"><span class="dl-ic" aria-hidden="true">&#8599;</span><span><b>Surat Keterangan Pemberian</b><small>Dibuka di Google Drive.</small></span></a>
+<a class="dl" href="https://drive.google.com/file/d/1KrSWCkUX23M_ZuO1prjSp-BKhPnRti-A/view?usp=drive_link" target="_blank" rel="noopener"><span class="dl-ic" aria-hidden="true">&#8599;</span><span><b>Surat Keterangan Nominasi</b><small>Dibuka di Google Drive.</small></span></a>
+<a class="dl" href="https://drive.google.com/file/d/1vSFI_SwjtC_WURLkUfeCBNOmxFkzFzIc/view?usp=drive_link" target="_blank" rel="noopener"><span class="dl-ic" aria-hidden="true">&#8599;</span><span><b>Formulir Bank BNI SimPel</b><small>Dibuka di Google Drive. Print, isi, dan tanda tangani orang tua.</small></span></a>
+</div>
+<p class="note">Status Nominasi berarti siswa masuk daftar nominasi penerima PIP. Status Pemberian berarti siswa masuk daftar pemberian PIP. Nomor rekening dan Virtual Account tidak ditampilkan.</p>
+</div></main>
+<script>
+const D=[{"n":"MUHAMMAD ISHLAH HARBI","k":10,"r":"X T OTO","s":"Nominasi"},{"n":"RIZA ADI WINATA","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"MUHAMAD RAPLIS HIDAYAT","k":10,"r":"X TM A","s":"Nominasi"},{"n":"DANU RISKYANSYAH","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"M. AL FARIZHI","k":10,"r":"X T ELKA C","s":"Nominasi"},{"n":"AHMAD DESFIAN","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"M. FARHAN ALDIEZHA","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"SYAHRIL FAUZAN","k":10,"r":"X TM B","s":"Nominasi"},{"n":"MUHAMMAD ARIF KURNIAWAN","k":10,"r":"X DPIB","s":"Nominasi"},{"n":"TEGAR JUNI YANTO","k":11,"r":"XI TP","s":"Nominasi"},{"n":"RAMZI ARYA PRATAMA","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"MARVEL RIVALDO","k":10,"r":"X TM B","s":"Nominasi"},{"n":"BIMA ANDIKA","k":11,"r":"XI TP","s":"Nominasi"},{"n":"IKHSAN JUL PRESTIAN","k":10,"r":"X TM B","s":"Nominasi"},{"n":"ADRYAN ZANO","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"AHMAD SAYKUNA","k":10,"r":"X TKL B","s":"Nominasi"},{"n":"REYHAN YULIARMAN PUTRA","k":11,"r":"XI TOI A","s":"Nominasi"},{"n":"YAUKEU ADI WINATA","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"SEPRIANDA RAMADHANI","k":11,"r":"XI TP","s":"Nominasi"},{"n":"AROVA LOVIANIF","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"FEBRIAN MUKTI P","k":11,"r":"XI TP","s":"Nominasi"},{"n":"VITO JULIANSYAH","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"DAVID NANDATAMA","k":10,"r":"X TM B","s":"Nominasi"},{"n":"AUREL HAKIM","k":10,"r":"X DPIB","s":"Nominasi"},{"n":"STEVANI OLIVIA MANIK","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"DEVAL ARDIANSYAH","k":10,"r":"X TM A","s":"Nominasi"},{"n":"DIKA SABRIAN PRATAMA","k":10,"r":"X T ELKA A","s":"Nominasi"},{"n":"RANGGA GUNAWAN","k":11,"r":"XI TITL B","s":"Nominasi"},{"n":"ARYA DWI YULIANTO","k":10,"r":"X TM B","s":"Nominasi"},{"n":"AFNI HIDAYATI","k":11,"r":"XI T ELIN","s":"Nominasi"},{"n":"SEBASTIAN MAULANA","k":10,"r":"X T ELKA C","s":"Nominasi"},{"n":"HADI PRATAMA NUR ARIF","k":10,"r":"X TM A","s":"Nominasi"},{"n":"EKA MARTINA","k":11,"r":"XI T ELIN","s":"Nominasi"},{"n":"KEYLA AGUSTIA RATIH","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"IGIN JULIAN","k":10,"r":"X TM A","s":"Nominasi"},{"n":"AGUNG ALAMSYAH","k":10,"r":"X TKL A","s":"Nominasi"},{"n":"OKTA DWI SETIAWAN","k":10,"r":"X TM B","s":"Nominasi"},{"n":"RAVAEL ADITIA PUTRA","k":10,"r":"X TKL A","s":"Nominasi"},{"n":"LUQY TRI NURDODY","k":10,"r":"X T ELKA B","s":"Nominasi"},{"n":"KEVIN ARDIANSYAH","k":11,"r":"XI DGM","s":"Nominasi"},{"n":"VONITA MAESAROH","k":10,"r":"X TKL B","s":"Nominasi"},{"n":"REZA ALHAFIZ","k":10,"r":"X TKL A","s":"Nominasi"},{"n":"MUHAMMAD AFIEF","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"IKHSAN KHALIF ALMUNANDAR","k":10,"r":"X TP FALO","s":"Nominasi"},{"n":"MIA ARYANI","k":11,"r":"XI DPIB","s":"Nominasi"},{"n":"BILLIANDA ALAM PATIHA","k":11,"r":"XI TP","s":"Nominasi"},{"n":"DEVKA NUR FAUZIAH","k":null,"r":null,"s":"Pemberian"},{"n":"DIYAN NOVERA","k":null,"r":null,"s":"Pemberian"},{"n":"NENCI HADIYANTI","k":null,"r":null,"s":"Pemberian"},{"n":"ELYN RAHAYU","k":null,"r":null,"s":"Pemberian"},{"n":"OLIVIA MARDICHA SISKA","k":null,"r":null,"s":"Pemberian"},{"n":"MARCO ARDIANSYAH","k":null,"r":null,"s":"Pemberian"},{"n":"YOGI MAULANA","k":null,"r":null,"s":"Pemberian"},{"n":"HAFIZH MAULANA","k":null,"r":null,"s":"Pemberian"},{"n":"ANGGEL RITA ROHMATIKA","k":null,"r":null,"s":"Pemberian"},{"n":"KIARA ARIFA","k":null,"r":null,"s":"Pemberian"},{"n":"APRILIA ZAHRA","k":null,"r":null,"s":"Pemberian"},{"n":"RAFI PRADUTA","k":null,"r":null,"s":"Pemberian"},{"n":"MAUDI FEBRIYAN","k":null,"r":null,"s":"Pemberian"}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nom=D.filter(x=>x.s==="Nominasi").length,pem=D.length-nom;
+$("stats").innerHTML=[[D.length,"Total penerima"],[nom,"Nominasi"],[pem,"Pemberian"]].map(a=>`<div class="stat"><b>${a[0]}</b><span>${a[1]}</span></div>`).join("");
+function render(){
+ const q=$("q").value.trim().toUpperCase(),s=$("fs").value;
+ const L=D.filter(x=>(!q||x.n.includes(q))&&(!s||x.s===s));
+ $("rows").innerHTML=L.map((x,i)=>`<tr><td class="no">${i+1}</td><td class="nm">${esc(x.n)}</td><td class="st"><span class="pill ${x.s}">${x.s}</span></td></tr>`).join("");
+ $("empty").hidden=L.length>0;
+ $("count").textContent=L.length===D.length?`Menampilkan semua ${L.length} siswa`:`Menampilkan ${L.length} dari ${D.length} siswa`;
+}
+["q","fs"].forEach(id=>$(id).addEventListener("input",render));
+render();
+</script>
